@@ -1,0 +1,938 @@
+﻿id,text,label,group,split,source_type,source,human_reviewed
+command_not_found-00-00,"bash: pandas: command not found
+Process finished with exit code 1",command_not_found,command_not_found-00,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-00-01,"Running Python exercise
+bash: numpy: command not found",command_not_found,command_not_found-00,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-00-02,bash: flask: command not found,command_not_found,command_not_found-00,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-00-03,"Running Python exercise
+bash: requests: command not found
+Process finished with exit code 1",command_not_found,command_not_found-00,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-00-04,bash: pytest: command not found,command_not_found,command_not_found-00,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-00-05,"Running Python exercise
+bash: scipy: command not found",command_not_found,command_not_found-00,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-00-06,"bash: matplotlib: command not found
+Process finished with exit code 1",command_not_found,command_not_found-00,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-00-07,"Running Python exercise
+bash: jupyter: command not found",command_not_found,command_not_found-00,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-01-00,"'pandas' is not recognized as an internal or external command, operable program or batch file.
+Process finished with exit code 1",command_not_found,command_not_found-01,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-01-01,"Running Python exercise
+'numpy' is not recognized as an internal or external command, operable program or batch file.",command_not_found,command_not_found-01,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-01-02,"'flask' is not recognized as an internal or external command, operable program or batch file.",command_not_found,command_not_found-01,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-01-03,"Running Python exercise
+'requests' is not recognized as an internal or external command, operable program or batch file.
+Process finished with exit code 1",command_not_found,command_not_found-01,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-01-04,"'pytest' is not recognized as an internal or external command, operable program or batch file.",command_not_found,command_not_found-01,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-01-05,"Running Python exercise
+'scipy' is not recognized as an internal or external command, operable program or batch file.",command_not_found,command_not_found-01,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-01-06,"'matplotlib' is not recognized as an internal or external command, operable program or batch file.
+Process finished with exit code 1",command_not_found,command_not_found-01,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-01-07,"Running Python exercise
+'jupyter' is not recognized as an internal or external command, operable program or batch file.",command_not_found,command_not_found-01,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-02-00,"pandas : The term 'pandas' is not recognized as the name of a cmdlet, function, script file, or operable program.
+Process finished with exit code 1",command_not_found,command_not_found-02,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-02-01,"Running Python exercise
+numpy : The term 'numpy' is not recognized as the name of a cmdlet, function, script file, or operable program.",command_not_found,command_not_found-02,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-02-02,"flask : The term 'flask' is not recognized as the name of a cmdlet, function, script file, or operable program.",command_not_found,command_not_found-02,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-02-03,"Running Python exercise
+requests : The term 'requests' is not recognized as the name of a cmdlet, function, script file, or operable program.
+Process finished with exit code 1",command_not_found,command_not_found-02,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-02-04,"pytest : The term 'pytest' is not recognized as the name of a cmdlet, function, script file, or operable program.",command_not_found,command_not_found-02,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-02-05,"Running Python exercise
+scipy : The term 'scipy' is not recognized as the name of a cmdlet, function, script file, or operable program.",command_not_found,command_not_found-02,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-02-06,"matplotlib : The term 'matplotlib' is not recognized as the name of a cmdlet, function, script file, or operable program.
+Process finished with exit code 1",command_not_found,command_not_found-02,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-02-07,"Running Python exercise
+jupyter : The term 'jupyter' is not recognized as the name of a cmdlet, function, script file, or operable program.",command_not_found,command_not_found-02,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-03-00,"/bin/sh: 1: pandas: not found
+Process finished with exit code 1",command_not_found,command_not_found-03,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-03-01,"Running Python exercise
+/bin/sh: 1: numpy: not found",command_not_found,command_not_found-03,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-03-02,/bin/sh: 1: flask: not found,command_not_found,command_not_found-03,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-03-03,"Running Python exercise
+/bin/sh: 1: requests: not found
+Process finished with exit code 1",command_not_found,command_not_found-03,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-03-04,/bin/sh: 1: pytest: not found,command_not_found,command_not_found-03,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-03-05,"Running Python exercise
+/bin/sh: 1: scipy: not found",command_not_found,command_not_found-03,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-03-06,"/bin/sh: 1: matplotlib: not found
+Process finished with exit code 1",command_not_found,command_not_found-03,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-03-07,"Running Python exercise
+/bin/sh: 1: jupyter: not found",command_not_found,command_not_found-03,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-04-00,"zsh: command not found: pandas
+Process finished with exit code 1",command_not_found,command_not_found-04,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-04-01,"Running Python exercise
+zsh: command not found: numpy",command_not_found,command_not_found-04,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-04-02,zsh: command not found: flask,command_not_found,command_not_found-04,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-04-03,"Running Python exercise
+zsh: command not found: requests
+Process finished with exit code 1",command_not_found,command_not_found-04,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-04-04,zsh: command not found: pytest,command_not_found,command_not_found-04,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-04-05,"Running Python exercise
+zsh: command not found: scipy",command_not_found,command_not_found-04,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-04-06,"zsh: command not found: matplotlib
+Process finished with exit code 1",command_not_found,command_not_found-04,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-04-07,"Running Python exercise
+zsh: command not found: jupyter",command_not_found,command_not_found-04,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-05-00,"env: 'pandas': No such file or directory
+Process finished with exit code 1",command_not_found,command_not_found-05,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-05-01,"Running Python exercise
+env: 'numpy': No such file or directory",command_not_found,command_not_found-05,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-05-02,env: 'flask': No such file or directory,command_not_found,command_not_found-05,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-05-03,"Running Python exercise
+env: 'requests': No such file or directory
+Process finished with exit code 1",command_not_found,command_not_found-05,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-05-04,env: 'pytest': No such file or directory,command_not_found,command_not_found-05,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-05-05,"Running Python exercise
+env: 'scipy': No such file or directory",command_not_found,command_not_found-05,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-05-06,"env: 'matplotlib': No such file or directory
+Process finished with exit code 1",command_not_found,command_not_found-05,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-05-07,"Running Python exercise
+env: 'jupyter': No such file or directory",command_not_found,command_not_found-05,train,authored_synthetic,training/build_dataset.py,False
+command_not_found-06-00,"The system cannot find the executable fastapi. Check PATH.
+Process finished with exit code 1",command_not_found,command_not_found-06,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-06-01,"Running Python exercise
+The system cannot find the executable polars. Check PATH.",command_not_found,command_not_found-06,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-06-02,The system cannot find the executable seaborn. Check PATH.,command_not_found,command_not_found-06,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-06-03,"Running Python exercise
+The system cannot find the executable pillow. Check PATH.
+Process finished with exit code 1",command_not_found,command_not_found-06,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-06-04,The system cannot find the executable uvicorn. Check PATH.,command_not_found,command_not_found-06,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-06-05,"Running Python exercise
+The system cannot find the executable nltk. Check PATH.",command_not_found,command_not_found-06,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-06-06,"The system cannot find the executable sympy. Check PATH.
+Process finished with exit code 1",command_not_found,command_not_found-06,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-06-07,"Running Python exercise
+The system cannot find the executable spacy. Check PATH.",command_not_found,command_not_found-06,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-07-00,"Failed to spawn fastapi: executable not found in PATH
+Process finished with exit code 1",command_not_found,command_not_found-07,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-07-01,"Running Python exercise
+Failed to spawn polars: executable not found in PATH",command_not_found,command_not_found-07,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-07-02,Failed to spawn seaborn: executable not found in PATH,command_not_found,command_not_found-07,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-07-03,"Running Python exercise
+Failed to spawn pillow: executable not found in PATH
+Process finished with exit code 1",command_not_found,command_not_found-07,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-07-04,Failed to spawn uvicorn: executable not found in PATH,command_not_found,command_not_found-07,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-07-05,"Running Python exercise
+Failed to spawn nltk: executable not found in PATH",command_not_found,command_not_found-07,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-07-06,"Failed to spawn sympy: executable not found in PATH
+Process finished with exit code 1",command_not_found,command_not_found-07,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-07-07,"Running Python exercise
+Failed to spawn spacy: executable not found in PATH",command_not_found,command_not_found-07,validation,authored_synthetic,training/build_dataset.py,False
+command_not_found-08-00,"fish: Unknown command: torch
+Process finished with exit code 1",command_not_found,command_not_found-08,test,authored_synthetic,training/build_dataset.py,False
+command_not_found-08-01,"Running Python exercise
+fish: Unknown command: sklearn",command_not_found,command_not_found-08,test,authored_synthetic,training/build_dataset.py,False
+command_not_found-08-02,fish: Unknown command: transformers,command_not_found,command_not_found-08,test,authored_synthetic,training/build_dataset.py,False
+command_not_found-08-03,"Running Python exercise
+fish: Unknown command: datasets
+Process finished with exit code 1",command_not_found,command_not_found-08,test,authored_synthetic,training/build_dataset.py,False
+command_not_found-08-04,fish: Unknown command: cv2,command_not_found,command_not_found-08,test,authored_synthetic,training/build_dataset.py,False
+command_not_found-08-05,"Running Python exercise
+fish: Unknown command: yaml",command_not_found,command_not_found-08,test,authored_synthetic,training/build_dataset.py,False
+command_not_found-08-06,"fish: Unknown command: rich
+Process finished with exit code 1",command_not_found,command_not_found-08,test,authored_synthetic,training/build_dataset.py,False
+command_not_found-08-07,"Running Python exercise
+fish: Unknown command: streamlit",command_not_found,command_not_found-08,test,authored_synthetic,training/build_dataset.py,False
+command_not_found-09-00,"Unable to locate interpreter executable torch; command lookup failed.
+Process finished with exit code 1",command_not_found,command_not_found-09,test,authored_synthetic,training/build_dataset.py,False
+command_not_found-09-01,"Running Python exercise
+Unable to locate interpreter executable sklearn; command lookup failed.",command_not_found,command_not_found-09,test,authored_synthetic,training/build_dataset.py,False
+command_not_found-09-02,Unable to locate interpreter executable transformers; command lookup failed.,command_not_found,command_not_found-09,test,authored_synthetic,training/build_dataset.py,False
+command_not_found-09-03,"Running Python exercise
+Unable to locate interpreter executable datasets; command lookup failed.
+Process finished with exit code 1",command_not_found,command_not_found-09,test,authored_synthetic,training/build_dataset.py,False
+command_not_found-09-04,Unable to locate interpreter executable cv2; command lookup failed.,command_not_found,command_not_found-09,test,authored_synthetic,training/build_dataset.py,False
+command_not_found-09-05,"Running Python exercise
+Unable to locate interpreter executable yaml; command lookup failed.",command_not_found,command_not_found-09,test,authored_synthetic,training/build_dataset.py,False
+command_not_found-09-06,"Unable to locate interpreter executable rich; command lookup failed.
+Process finished with exit code 1",command_not_found,command_not_found-09,test,authored_synthetic,training/build_dataset.py,False
+command_not_found-09-07,"Running Python exercise
+Unable to locate interpreter executable streamlit; command lookup failed.",command_not_found,command_not_found-09,test,authored_synthetic,training/build_dataset.py,False
+module_missing-00-00,"ModuleNotFoundError: No module named 'pandas'
+Process finished with exit code 1",module_missing,module_missing-00,train,authored_synthetic,training/build_dataset.py,False
+module_missing-00-01,"Running Python exercise
+ModuleNotFoundError: No module named 'numpy'",module_missing,module_missing-00,train,authored_synthetic,training/build_dataset.py,False
+module_missing-00-02,ModuleNotFoundError: No module named 'flask',module_missing,module_missing-00,train,authored_synthetic,training/build_dataset.py,False
+module_missing-00-03,"Running Python exercise
+ModuleNotFoundError: No module named 'requests'
+Process finished with exit code 1",module_missing,module_missing-00,train,authored_synthetic,training/build_dataset.py,False
+module_missing-00-04,ModuleNotFoundError: No module named 'pytest',module_missing,module_missing-00,train,authored_synthetic,training/build_dataset.py,False
+module_missing-00-05,"Running Python exercise
+ModuleNotFoundError: No module named 'scipy'",module_missing,module_missing-00,train,authored_synthetic,training/build_dataset.py,False
+module_missing-00-06,"ModuleNotFoundError: No module named 'matplotlib'
+Process finished with exit code 1",module_missing,module_missing-00,train,authored_synthetic,training/build_dataset.py,False
+module_missing-00-07,"Running Python exercise
+ModuleNotFoundError: No module named 'jupyter'",module_missing,module_missing-00,train,authored_synthetic,training/build_dataset.py,False
+module_missing-01-00,"ImportError: No module named pandas
+Process finished with exit code 1",module_missing,module_missing-01,train,authored_synthetic,training/build_dataset.py,False
+module_missing-01-01,"Running Python exercise
+ImportError: No module named numpy",module_missing,module_missing-01,train,authored_synthetic,training/build_dataset.py,False
+module_missing-01-02,ImportError: No module named flask,module_missing,module_missing-01,train,authored_synthetic,training/build_dataset.py,False
+module_missing-01-03,"Running Python exercise
+ImportError: No module named requests
+Process finished with exit code 1",module_missing,module_missing-01,train,authored_synthetic,training/build_dataset.py,False
+module_missing-01-04,ImportError: No module named pytest,module_missing,module_missing-01,train,authored_synthetic,training/build_dataset.py,False
+module_missing-01-05,"Running Python exercise
+ImportError: No module named scipy",module_missing,module_missing-01,train,authored_synthetic,training/build_dataset.py,False
+module_missing-01-06,"ImportError: No module named matplotlib
+Process finished with exit code 1",module_missing,module_missing-01,train,authored_synthetic,training/build_dataset.py,False
+module_missing-01-07,"Running Python exercise
+ImportError: No module named jupyter",module_missing,module_missing-01,train,authored_synthetic,training/build_dataset.py,False
+module_missing-02-00,"Traceback (most recent call last):
+  File 'main.py', line 2, in <module>
+    import pandas
+ModuleNotFoundError: No module named 'pandas'
+Process finished with exit code 1",module_missing,module_missing-02,train,authored_synthetic,training/build_dataset.py,False
+module_missing-02-01,"Running Python exercise
+Traceback (most recent call last):
+  File 'main.py', line 2, in <module>
+    import numpy
+ModuleNotFoundError: No module named 'numpy'",module_missing,module_missing-02,train,authored_synthetic,training/build_dataset.py,False
+module_missing-02-02,"Traceback (most recent call last):
+  File 'main.py', line 2, in <module>
+    import flask
+ModuleNotFoundError: No module named 'flask'",module_missing,module_missing-02,train,authored_synthetic,training/build_dataset.py,False
+module_missing-02-03,"Running Python exercise
+Traceback (most recent call last):
+  File 'main.py', line 2, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Process finished with exit code 1",module_missing,module_missing-02,train,authored_synthetic,training/build_dataset.py,False
+module_missing-02-04,"Traceback (most recent call last):
+  File 'main.py', line 2, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'",module_missing,module_missing-02,train,authored_synthetic,training/build_dataset.py,False
+module_missing-02-05,"Running Python exercise
+Traceback (most recent call last):
+  File 'main.py', line 2, in <module>
+    import scipy
+ModuleNotFoundError: No module named 'scipy'",module_missing,module_missing-02,train,authored_synthetic,training/build_dataset.py,False
+module_missing-02-06,"Traceback (most recent call last):
+  File 'main.py', line 2, in <module>
+    import matplotlib
+ModuleNotFoundError: No module named 'matplotlib'
+Process finished with exit code 1",module_missing,module_missing-02,train,authored_synthetic,training/build_dataset.py,False
+module_missing-02-07,"Running Python exercise
+Traceback (most recent call last):
+  File 'main.py', line 2, in <module>
+    import jupyter
+ModuleNotFoundError: No module named 'jupyter'",module_missing,module_missing-02,train,authored_synthetic,training/build_dataset.py,False
+module_missing-03-00,"Importing pandas failed. The module could not be found.
+Process finished with exit code 1",module_missing,module_missing-03,train,authored_synthetic,training/build_dataset.py,False
+module_missing-03-01,"Running Python exercise
+Importing numpy failed. The module could not be found.",module_missing,module_missing-03,train,authored_synthetic,training/build_dataset.py,False
+module_missing-03-02,Importing flask failed. The module could not be found.,module_missing,module_missing-03,train,authored_synthetic,training/build_dataset.py,False
+module_missing-03-03,"Running Python exercise
+Importing requests failed. The module could not be found.
+Process finished with exit code 1",module_missing,module_missing-03,train,authored_synthetic,training/build_dataset.py,False
+module_missing-03-04,Importing pytest failed. The module could not be found.,module_missing,module_missing-03,train,authored_synthetic,training/build_dataset.py,False
+module_missing-03-05,"Running Python exercise
+Importing scipy failed. The module could not be found.",module_missing,module_missing-03,train,authored_synthetic,training/build_dataset.py,False
+module_missing-03-06,"Importing matplotlib failed. The module could not be found.
+Process finished with exit code 1",module_missing,module_missing-03,train,authored_synthetic,training/build_dataset.py,False
+module_missing-03-07,"Running Python exercise
+Importing jupyter failed. The module could not be found.",module_missing,module_missing-03,train,authored_synthetic,training/build_dataset.py,False
+module_missing-04-00,"The Python module pandas is missing from this interpreter.
+Process finished with exit code 1",module_missing,module_missing-04,train,authored_synthetic,training/build_dataset.py,False
+module_missing-04-01,"Running Python exercise
+The Python module numpy is missing from this interpreter.",module_missing,module_missing-04,train,authored_synthetic,training/build_dataset.py,False
+module_missing-04-02,The Python module flask is missing from this interpreter.,module_missing,module_missing-04,train,authored_synthetic,training/build_dataset.py,False
+module_missing-04-03,"Running Python exercise
+The Python module requests is missing from this interpreter.
+Process finished with exit code 1",module_missing,module_missing-04,train,authored_synthetic,training/build_dataset.py,False
+module_missing-04-04,The Python module pytest is missing from this interpreter.,module_missing,module_missing-04,train,authored_synthetic,training/build_dataset.py,False
+module_missing-04-05,"Running Python exercise
+The Python module scipy is missing from this interpreter.",module_missing,module_missing-04,train,authored_synthetic,training/build_dataset.py,False
+module_missing-04-06,"The Python module matplotlib is missing from this interpreter.
+Process finished with exit code 1",module_missing,module_missing-04,train,authored_synthetic,training/build_dataset.py,False
+module_missing-04-07,"Running Python exercise
+The Python module jupyter is missing from this interpreter.",module_missing,module_missing-04,train,authored_synthetic,training/build_dataset.py,False
+module_missing-05-00,"python -m pandas
+No module named pandas
+Process finished with exit code 1",module_missing,module_missing-05,train,authored_synthetic,training/build_dataset.py,False
+module_missing-05-01,"Running Python exercise
+python -m numpy
+No module named numpy",module_missing,module_missing-05,train,authored_synthetic,training/build_dataset.py,False
+module_missing-05-02,"python -m flask
+No module named flask",module_missing,module_missing-05,train,authored_synthetic,training/build_dataset.py,False
+module_missing-05-03,"Running Python exercise
+python -m requests
+No module named requests
+Process finished with exit code 1",module_missing,module_missing-05,train,authored_synthetic,training/build_dataset.py,False
+module_missing-05-04,"python -m pytest
+No module named pytest",module_missing,module_missing-05,train,authored_synthetic,training/build_dataset.py,False
+module_missing-05-05,"Running Python exercise
+python -m scipy
+No module named scipy",module_missing,module_missing-05,train,authored_synthetic,training/build_dataset.py,False
+module_missing-05-06,"python -m matplotlib
+No module named matplotlib
+Process finished with exit code 1",module_missing,module_missing-05,train,authored_synthetic,training/build_dataset.py,False
+module_missing-05-07,"Running Python exercise
+python -m jupyter
+No module named jupyter",module_missing,module_missing-05,train,authored_synthetic,training/build_dataset.py,False
+module_missing-06-00,"Python cannot find the installed module fastapi in sys.path.
+Process finished with exit code 1",module_missing,module_missing-06,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-06-01,"Running Python exercise
+Python cannot find the installed module polars in sys.path.",module_missing,module_missing-06,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-06-02,Python cannot find the installed module seaborn in sys.path.,module_missing,module_missing-06,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-06-03,"Running Python exercise
+Python cannot find the installed module pillow in sys.path.
+Process finished with exit code 1",module_missing,module_missing-06,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-06-04,Python cannot find the installed module uvicorn in sys.path.,module_missing,module_missing-06,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-06-05,"Running Python exercise
+Python cannot find the installed module nltk in sys.path.",module_missing,module_missing-06,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-06-06,"Python cannot find the installed module sympy in sys.path.
+Process finished with exit code 1",module_missing,module_missing-06,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-06-07,"Running Python exercise
+Python cannot find the installed module spacy in sys.path.",module_missing,module_missing-06,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-07-00,"Import failed because the package fastapi is absent in the active environment.
+Process finished with exit code 1",module_missing,module_missing-07,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-07-01,"Running Python exercise
+Import failed because the package polars is absent in the active environment.",module_missing,module_missing-07,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-07-02,Import failed because the package seaborn is absent in the active environment.,module_missing,module_missing-07,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-07-03,"Running Python exercise
+Import failed because the package pillow is absent in the active environment.
+Process finished with exit code 1",module_missing,module_missing-07,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-07-04,Import failed because the package uvicorn is absent in the active environment.,module_missing,module_missing-07,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-07-05,"Running Python exercise
+Import failed because the package nltk is absent in the active environment.",module_missing,module_missing-07,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-07-06,"Import failed because the package sympy is absent in the active environment.
+Process finished with exit code 1",module_missing,module_missing-07,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-07-07,"Running Python exercise
+Import failed because the package spacy is absent in the active environment.",module_missing,module_missing-07,validation,authored_synthetic,training/build_dataset.py,False
+module_missing-08-00,"Cannot locate module torch while importing the application.
+Process finished with exit code 1",module_missing,module_missing-08,test,authored_synthetic,training/build_dataset.py,False
+module_missing-08-01,"Running Python exercise
+Cannot locate module sklearn while importing the application.",module_missing,module_missing-08,test,authored_synthetic,training/build_dataset.py,False
+module_missing-08-02,Cannot locate module transformers while importing the application.,module_missing,module_missing-08,test,authored_synthetic,training/build_dataset.py,False
+module_missing-08-03,"Running Python exercise
+Cannot locate module datasets while importing the application.
+Process finished with exit code 1",module_missing,module_missing-08,test,authored_synthetic,training/build_dataset.py,False
+module_missing-08-04,Cannot locate module cv2 while importing the application.,module_missing,module_missing-08,test,authored_synthetic,training/build_dataset.py,False
+module_missing-08-05,"Running Python exercise
+Cannot locate module yaml while importing the application.",module_missing,module_missing-08,test,authored_synthetic,training/build_dataset.py,False
+module_missing-08-06,"Cannot locate module rich while importing the application.
+Process finished with exit code 1",module_missing,module_missing-08,test,authored_synthetic,training/build_dataset.py,False
+module_missing-08-07,"Running Python exercise
+Cannot locate module streamlit while importing the application.",module_missing,module_missing-08,test,authored_synthetic,training/build_dataset.py,False
+module_missing-09-00,"No Python package called torch is available to import.
+Process finished with exit code 1",module_missing,module_missing-09,test,authored_synthetic,training/build_dataset.py,False
+module_missing-09-01,"Running Python exercise
+No Python package called sklearn is available to import.",module_missing,module_missing-09,test,authored_synthetic,training/build_dataset.py,False
+module_missing-09-02,No Python package called transformers is available to import.,module_missing,module_missing-09,test,authored_synthetic,training/build_dataset.py,False
+module_missing-09-03,"Running Python exercise
+No Python package called datasets is available to import.
+Process finished with exit code 1",module_missing,module_missing-09,test,authored_synthetic,training/build_dataset.py,False
+module_missing-09-04,No Python package called cv2 is available to import.,module_missing,module_missing-09,test,authored_synthetic,training/build_dataset.py,False
+module_missing-09-05,"Running Python exercise
+No Python package called yaml is available to import.",module_missing,module_missing-09,test,authored_synthetic,training/build_dataset.py,False
+module_missing-09-06,"No Python package called rich is available to import.
+Process finished with exit code 1",module_missing,module_missing-09,test,authored_synthetic,training/build_dataset.py,False
+module_missing-09-07,"Running Python exercise
+No Python package called streamlit is available to import.",module_missing,module_missing-09,test,authored_synthetic,training/build_dataset.py,False
+syntax-00-00,"SyntaxError: invalid syntax
+  File 'pandas.py', line 4
+Process finished with exit code 1",syntax,syntax-00,train,authored_synthetic,training/build_dataset.py,False
+syntax-00-01,"Running Python exercise
+SyntaxError: invalid syntax
+  File 'numpy.py', line 4",syntax,syntax-00,train,authored_synthetic,training/build_dataset.py,False
+syntax-00-02,"SyntaxError: invalid syntax
+  File 'flask.py', line 4",syntax,syntax-00,train,authored_synthetic,training/build_dataset.py,False
+syntax-00-03,"Running Python exercise
+SyntaxError: invalid syntax
+  File 'requests.py', line 4
+Process finished with exit code 1",syntax,syntax-00,train,authored_synthetic,training/build_dataset.py,False
+syntax-00-04,"SyntaxError: invalid syntax
+  File 'pytest.py', line 4",syntax,syntax-00,train,authored_synthetic,training/build_dataset.py,False
+syntax-00-05,"Running Python exercise
+SyntaxError: invalid syntax
+  File 'scipy.py', line 4",syntax,syntax-00,train,authored_synthetic,training/build_dataset.py,False
+syntax-00-06,"SyntaxError: invalid syntax
+  File 'matplotlib.py', line 4
+Process finished with exit code 1",syntax,syntax-00,train,authored_synthetic,training/build_dataset.py,False
+syntax-00-07,"Running Python exercise
+SyntaxError: invalid syntax
+  File 'jupyter.py', line 4",syntax,syntax-00,train,authored_synthetic,training/build_dataset.py,False
+syntax-01-00,"IndentationError: expected an indented block after 'if' statement
+Process finished with exit code 1",syntax,syntax-01,train,authored_synthetic,training/build_dataset.py,False
+syntax-01-01,"Running Python exercise
+IndentationError: expected an indented block after 'if' statement",syntax,syntax-01,train,authored_synthetic,training/build_dataset.py,False
+syntax-01-02,IndentationError: expected an indented block after 'if' statement,syntax,syntax-01,train,authored_synthetic,training/build_dataset.py,False
+syntax-01-03,"Running Python exercise
+IndentationError: expected an indented block after 'if' statement
+Process finished with exit code 1",syntax,syntax-01,train,authored_synthetic,training/build_dataset.py,False
+syntax-02-00,"TabError: inconsistent use of tabs and spaces in indentation
+Process finished with exit code 1",syntax,syntax-02,train,authored_synthetic,training/build_dataset.py,False
+syntax-02-01,"Running Python exercise
+TabError: inconsistent use of tabs and spaces in indentation",syntax,syntax-02,train,authored_synthetic,training/build_dataset.py,False
+syntax-02-02,TabError: inconsistent use of tabs and spaces in indentation,syntax,syntax-02,train,authored_synthetic,training/build_dataset.py,False
+syntax-02-03,"Running Python exercise
+TabError: inconsistent use of tabs and spaces in indentation
+Process finished with exit code 1",syntax,syntax-02,train,authored_synthetic,training/build_dataset.py,False
+syntax-03-00,"SyntaxError: '(' was never closed in pandas.py
+Process finished with exit code 1",syntax,syntax-03,train,authored_synthetic,training/build_dataset.py,False
+syntax-03-01,"Running Python exercise
+SyntaxError: '(' was never closed in numpy.py",syntax,syntax-03,train,authored_synthetic,training/build_dataset.py,False
+syntax-03-02,SyntaxError: '(' was never closed in flask.py,syntax,syntax-03,train,authored_synthetic,training/build_dataset.py,False
+syntax-03-03,"Running Python exercise
+SyntaxError: '(' was never closed in requests.py
+Process finished with exit code 1",syntax,syntax-03,train,authored_synthetic,training/build_dataset.py,False
+syntax-03-04,SyntaxError: '(' was never closed in pytest.py,syntax,syntax-03,train,authored_synthetic,training/build_dataset.py,False
+syntax-03-05,"Running Python exercise
+SyntaxError: '(' was never closed in scipy.py",syntax,syntax-03,train,authored_synthetic,training/build_dataset.py,False
+syntax-03-06,"SyntaxError: '(' was never closed in matplotlib.py
+Process finished with exit code 1",syntax,syntax-03,train,authored_synthetic,training/build_dataset.py,False
+syntax-03-07,"Running Python exercise
+SyntaxError: '(' was never closed in jupyter.py",syntax,syntax-03,train,authored_synthetic,training/build_dataset.py,False
+syntax-04-00,"SyntaxError: unterminated string literal (detected at line 3)
+Process finished with exit code 1",syntax,syntax-04,train,authored_synthetic,training/build_dataset.py,False
+syntax-04-01,"Running Python exercise
+SyntaxError: unterminated string literal (detected at line 3)",syntax,syntax-04,train,authored_synthetic,training/build_dataset.py,False
+syntax-04-02,SyntaxError: unterminated string literal (detected at line 3),syntax,syntax-04,train,authored_synthetic,training/build_dataset.py,False
+syntax-04-03,"Running Python exercise
+SyntaxError: unterminated string literal (detected at line 3)
+Process finished with exit code 1",syntax,syntax-04,train,authored_synthetic,training/build_dataset.py,False
+syntax-05-00,"SyntaxError: expected ':' after function definition in pandas.py
+Process finished with exit code 1",syntax,syntax-05,train,authored_synthetic,training/build_dataset.py,False
+syntax-05-01,"Running Python exercise
+SyntaxError: expected ':' after function definition in numpy.py",syntax,syntax-05,train,authored_synthetic,training/build_dataset.py,False
+syntax-05-02,SyntaxError: expected ':' after function definition in flask.py,syntax,syntax-05,train,authored_synthetic,training/build_dataset.py,False
+syntax-05-03,"Running Python exercise
+SyntaxError: expected ':' after function definition in requests.py
+Process finished with exit code 1",syntax,syntax-05,train,authored_synthetic,training/build_dataset.py,False
+syntax-05-04,SyntaxError: expected ':' after function definition in pytest.py,syntax,syntax-05,train,authored_synthetic,training/build_dataset.py,False
+syntax-05-05,"Running Python exercise
+SyntaxError: expected ':' after function definition in scipy.py",syntax,syntax-05,train,authored_synthetic,training/build_dataset.py,False
+syntax-05-06,"SyntaxError: expected ':' after function definition in matplotlib.py
+Process finished with exit code 1",syntax,syntax-05,train,authored_synthetic,training/build_dataset.py,False
+syntax-05-07,"Running Python exercise
+SyntaxError: expected ':' after function definition in jupyter.py",syntax,syntax-05,train,authored_synthetic,training/build_dataset.py,False
+syntax-06-00,"SyntaxError: Missing parentheses in call to 'print'
+Process finished with exit code 1",syntax,syntax-06,validation,authored_synthetic,training/build_dataset.py,False
+syntax-06-01,"Running Python exercise
+SyntaxError: Missing parentheses in call to 'print'",syntax,syntax-06,validation,authored_synthetic,training/build_dataset.py,False
+syntax-06-02,SyntaxError: Missing parentheses in call to 'print',syntax,syntax-06,validation,authored_synthetic,training/build_dataset.py,False
+syntax-06-03,"Running Python exercise
+SyntaxError: Missing parentheses in call to 'print'
+Process finished with exit code 1",syntax,syntax-06,validation,authored_synthetic,training/build_dataset.py,False
+syntax-07-00,"IndentationError: unexpected indent in fastapi.py
+Process finished with exit code 1",syntax,syntax-07,validation,authored_synthetic,training/build_dataset.py,False
+syntax-07-01,"Running Python exercise
+IndentationError: unexpected indent in polars.py",syntax,syntax-07,validation,authored_synthetic,training/build_dataset.py,False
+syntax-07-02,IndentationError: unexpected indent in seaborn.py,syntax,syntax-07,validation,authored_synthetic,training/build_dataset.py,False
+syntax-07-03,"Running Python exercise
+IndentationError: unexpected indent in pillow.py
+Process finished with exit code 1",syntax,syntax-07,validation,authored_synthetic,training/build_dataset.py,False
+syntax-07-04,IndentationError: unexpected indent in uvicorn.py,syntax,syntax-07,validation,authored_synthetic,training/build_dataset.py,False
+syntax-07-05,"Running Python exercise
+IndentationError: unexpected indent in nltk.py",syntax,syntax-07,validation,authored_synthetic,training/build_dataset.py,False
+syntax-07-06,"IndentationError: unexpected indent in sympy.py
+Process finished with exit code 1",syntax,syntax-07,validation,authored_synthetic,training/build_dataset.py,False
+syntax-07-07,"Running Python exercise
+IndentationError: unexpected indent in spacy.py",syntax,syntax-07,validation,authored_synthetic,training/build_dataset.py,False
+syntax-08-00,"SyntaxError: unmatched ']' in torch.py
+Process finished with exit code 1",syntax,syntax-08,test,authored_synthetic,training/build_dataset.py,False
+syntax-08-01,"Running Python exercise
+SyntaxError: unmatched ']' in sklearn.py",syntax,syntax-08,test,authored_synthetic,training/build_dataset.py,False
+syntax-08-02,SyntaxError: unmatched ']' in transformers.py,syntax,syntax-08,test,authored_synthetic,training/build_dataset.py,False
+syntax-08-03,"Running Python exercise
+SyntaxError: unmatched ']' in datasets.py
+Process finished with exit code 1",syntax,syntax-08,test,authored_synthetic,training/build_dataset.py,False
+syntax-08-04,SyntaxError: unmatched ']' in cv2.py,syntax,syntax-08,test,authored_synthetic,training/build_dataset.py,False
+syntax-08-05,"Running Python exercise
+SyntaxError: unmatched ']' in yaml.py",syntax,syntax-08,test,authored_synthetic,training/build_dataset.py,False
+syntax-08-06,"SyntaxError: unmatched ']' in rich.py
+Process finished with exit code 1",syntax,syntax-08,test,authored_synthetic,training/build_dataset.py,False
+syntax-08-07,"Running Python exercise
+SyntaxError: unmatched ']' in streamlit.py",syntax,syntax-08,test,authored_synthetic,training/build_dataset.py,False
+syntax-09-00,"SyntaxError: cannot assign to literal here. Maybe you meant '==' instead of '='?
+Process finished with exit code 1",syntax,syntax-09,test,authored_synthetic,training/build_dataset.py,False
+syntax-09-01,"Running Python exercise
+SyntaxError: cannot assign to literal here. Maybe you meant '==' instead of '='?",syntax,syntax-09,test,authored_synthetic,training/build_dataset.py,False
+syntax-09-02,SyntaxError: cannot assign to literal here. Maybe you meant '==' instead of '='?,syntax,syntax-09,test,authored_synthetic,training/build_dataset.py,False
+syntax-09-03,"Running Python exercise
+SyntaxError: cannot assign to literal here. Maybe you meant '==' instead of '='?
+Process finished with exit code 1",syntax,syntax-09,test,authored_synthetic,training/build_dataset.py,False
+permission-00-00,"PermissionError: [Errno 13] Permission denied: 'pandas.csv'
+Process finished with exit code 1",permission,permission-00,train,authored_synthetic,training/build_dataset.py,False
+permission-00-01,"Running Python exercise
+PermissionError: [Errno 13] Permission denied: 'numpy.csv'",permission,permission-00,train,authored_synthetic,training/build_dataset.py,False
+permission-00-02,PermissionError: [Errno 13] Permission denied: 'flask.csv',permission,permission-00,train,authored_synthetic,training/build_dataset.py,False
+permission-00-03,"Running Python exercise
+PermissionError: [Errno 13] Permission denied: 'requests.csv'
+Process finished with exit code 1",permission,permission-00,train,authored_synthetic,training/build_dataset.py,False
+permission-00-04,PermissionError: [Errno 13] Permission denied: 'pytest.csv',permission,permission-00,train,authored_synthetic,training/build_dataset.py,False
+permission-00-05,"Running Python exercise
+PermissionError: [Errno 13] Permission denied: 'scipy.csv'",permission,permission-00,train,authored_synthetic,training/build_dataset.py,False
+permission-00-06,"PermissionError: [Errno 13] Permission denied: 'matplotlib.csv'
+Process finished with exit code 1",permission,permission-00,train,authored_synthetic,training/build_dataset.py,False
+permission-00-07,"Running Python exercise
+PermissionError: [Errno 13] Permission denied: 'jupyter.csv'",permission,permission-00,train,authored_synthetic,training/build_dataset.py,False
+permission-01-00,"ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: 'pandas'
+Process finished with exit code 1",permission,permission-01,train,authored_synthetic,training/build_dataset.py,False
+permission-01-01,"Running Python exercise
+ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: 'numpy'",permission,permission-01,train,authored_synthetic,training/build_dataset.py,False
+permission-01-02,ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: 'flask',permission,permission-01,train,authored_synthetic,training/build_dataset.py,False
+permission-01-03,"Running Python exercise
+ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: 'requests'
+Process finished with exit code 1",permission,permission-01,train,authored_synthetic,training/build_dataset.py,False
+permission-01-04,ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: 'pytest',permission,permission-01,train,authored_synthetic,training/build_dataset.py,False
+permission-01-05,"Running Python exercise
+ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: 'scipy'",permission,permission-01,train,authored_synthetic,training/build_dataset.py,False
+permission-01-06,"ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: 'matplotlib'
+Process finished with exit code 1",permission,permission-01,train,authored_synthetic,training/build_dataset.py,False
+permission-01-07,"Running Python exercise
+ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: 'jupyter'",permission,permission-01,train,authored_synthetic,training/build_dataset.py,False
+permission-02-00,"OSError: [WinError 5] Access is denied: 'pandas'
+Process finished with exit code 1",permission,permission-02,train,authored_synthetic,training/build_dataset.py,False
+permission-02-01,"Running Python exercise
+OSError: [WinError 5] Access is denied: 'numpy'",permission,permission-02,train,authored_synthetic,training/build_dataset.py,False
+permission-02-02,OSError: [WinError 5] Access is denied: 'flask',permission,permission-02,train,authored_synthetic,training/build_dataset.py,False
+permission-02-03,"Running Python exercise
+OSError: [WinError 5] Access is denied: 'requests'
+Process finished with exit code 1",permission,permission-02,train,authored_synthetic,training/build_dataset.py,False
+permission-02-04,OSError: [WinError 5] Access is denied: 'pytest',permission,permission-02,train,authored_synthetic,training/build_dataset.py,False
+permission-02-05,"Running Python exercise
+OSError: [WinError 5] Access is denied: 'scipy'",permission,permission-02,train,authored_synthetic,training/build_dataset.py,False
+permission-02-06,"OSError: [WinError 5] Access is denied: 'matplotlib'
+Process finished with exit code 1",permission,permission-02,train,authored_synthetic,training/build_dataset.py,False
+permission-02-07,"Running Python exercise
+OSError: [WinError 5] Access is denied: 'jupyter'",permission,permission-02,train,authored_synthetic,training/build_dataset.py,False
+permission-03-00,"bash: ./pandas: Permission denied
+Process finished with exit code 1",permission,permission-03,train,authored_synthetic,training/build_dataset.py,False
+permission-03-01,"Running Python exercise
+bash: ./numpy: Permission denied",permission,permission-03,train,authored_synthetic,training/build_dataset.py,False
+permission-03-02,bash: ./flask: Permission denied,permission,permission-03,train,authored_synthetic,training/build_dataset.py,False
+permission-03-03,"Running Python exercise
+bash: ./requests: Permission denied
+Process finished with exit code 1",permission,permission-03,train,authored_synthetic,training/build_dataset.py,False
+permission-03-04,bash: ./pytest: Permission denied,permission,permission-03,train,authored_synthetic,training/build_dataset.py,False
+permission-03-05,"Running Python exercise
+bash: ./scipy: Permission denied",permission,permission-03,train,authored_synthetic,training/build_dataset.py,False
+permission-03-06,"bash: ./matplotlib: Permission denied
+Process finished with exit code 1",permission,permission-03,train,authored_synthetic,training/build_dataset.py,False
+permission-03-07,"Running Python exercise
+bash: ./jupyter: Permission denied",permission,permission-03,train,authored_synthetic,training/build_dataset.py,False
+permission-04-00,"Unable to write pandas: insufficient privileges
+Process finished with exit code 1",permission,permission-04,train,authored_synthetic,training/build_dataset.py,False
+permission-04-01,"Running Python exercise
+Unable to write numpy: insufficient privileges",permission,permission-04,train,authored_synthetic,training/build_dataset.py,False
+permission-04-02,Unable to write flask: insufficient privileges,permission,permission-04,train,authored_synthetic,training/build_dataset.py,False
+permission-04-03,"Running Python exercise
+Unable to write requests: insufficient privileges
+Process finished with exit code 1",permission,permission-04,train,authored_synthetic,training/build_dataset.py,False
+permission-04-04,Unable to write pytest: insufficient privileges,permission,permission-04,train,authored_synthetic,training/build_dataset.py,False
+permission-04-05,"Running Python exercise
+Unable to write scipy: insufficient privileges",permission,permission-04,train,authored_synthetic,training/build_dataset.py,False
+permission-04-06,"Unable to write matplotlib: insufficient privileges
+Process finished with exit code 1",permission,permission-04,train,authored_synthetic,training/build_dataset.py,False
+permission-04-07,"Running Python exercise
+Unable to write jupyter: insufficient privileges",permission,permission-04,train,authored_synthetic,training/build_dataset.py,False
+permission-05-00,"Access denied while opening pandas. Administrator permission required.
+Process finished with exit code 1",permission,permission-05,train,authored_synthetic,training/build_dataset.py,False
+permission-05-01,"Running Python exercise
+Access denied while opening numpy. Administrator permission required.",permission,permission-05,train,authored_synthetic,training/build_dataset.py,False
+permission-05-02,Access denied while opening flask. Administrator permission required.,permission,permission-05,train,authored_synthetic,training/build_dataset.py,False
+permission-05-03,"Running Python exercise
+Access denied while opening requests. Administrator permission required.
+Process finished with exit code 1",permission,permission-05,train,authored_synthetic,training/build_dataset.py,False
+permission-05-04,Access denied while opening pytest. Administrator permission required.,permission,permission-05,train,authored_synthetic,training/build_dataset.py,False
+permission-05-05,"Running Python exercise
+Access denied while opening scipy. Administrator permission required.",permission,permission-05,train,authored_synthetic,training/build_dataset.py,False
+permission-05-06,"Access denied while opening matplotlib. Administrator permission required.
+Process finished with exit code 1",permission,permission-05,train,authored_synthetic,training/build_dataset.py,False
+permission-05-07,"Running Python exercise
+Access denied while opening jupyter. Administrator permission required.",permission,permission-05,train,authored_synthetic,training/build_dataset.py,False
+permission-06-00,"Operation not permitted: cannot modify fastapi
+Process finished with exit code 1",permission,permission-06,validation,authored_synthetic,training/build_dataset.py,False
+permission-06-01,"Running Python exercise
+Operation not permitted: cannot modify polars",permission,permission-06,validation,authored_synthetic,training/build_dataset.py,False
+permission-06-02,Operation not permitted: cannot modify seaborn,permission,permission-06,validation,authored_synthetic,training/build_dataset.py,False
+permission-06-03,"Running Python exercise
+Operation not permitted: cannot modify pillow
+Process finished with exit code 1",permission,permission-06,validation,authored_synthetic,training/build_dataset.py,False
+permission-06-04,Operation not permitted: cannot modify uvicorn,permission,permission-06,validation,authored_synthetic,training/build_dataset.py,False
+permission-06-05,"Running Python exercise
+Operation not permitted: cannot modify nltk",permission,permission-06,validation,authored_synthetic,training/build_dataset.py,False
+permission-06-06,"Operation not permitted: cannot modify sympy
+Process finished with exit code 1",permission,permission-06,validation,authored_synthetic,training/build_dataset.py,False
+permission-06-07,"Running Python exercise
+Operation not permitted: cannot modify spacy",permission,permission-06,validation,authored_synthetic,training/build_dataset.py,False
+permission-07-00,"Cannot save fastapi: read-only file system
+Process finished with exit code 1",permission,permission-07,validation,authored_synthetic,training/build_dataset.py,False
+permission-07-01,"Running Python exercise
+Cannot save polars: read-only file system",permission,permission-07,validation,authored_synthetic,training/build_dataset.py,False
+permission-07-02,Cannot save seaborn: read-only file system,permission,permission-07,validation,authored_synthetic,training/build_dataset.py,False
+permission-07-03,"Running Python exercise
+Cannot save pillow: read-only file system
+Process finished with exit code 1",permission,permission-07,validation,authored_synthetic,training/build_dataset.py,False
+permission-07-04,Cannot save uvicorn: read-only file system,permission,permission-07,validation,authored_synthetic,training/build_dataset.py,False
+permission-07-05,"Running Python exercise
+Cannot save nltk: read-only file system",permission,permission-07,validation,authored_synthetic,training/build_dataset.py,False
+permission-07-06,"Cannot save sympy: read-only file system
+Process finished with exit code 1",permission,permission-07,validation,authored_synthetic,training/build_dataset.py,False
+permission-07-07,"Running Python exercise
+Cannot save spacy: read-only file system",permission,permission-07,validation,authored_synthetic,training/build_dataset.py,False
+permission-08-00,"PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'torch'
+Process finished with exit code 1",permission,permission-08,test,authored_synthetic,training/build_dataset.py,False
+permission-08-01,"Running Python exercise
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'sklearn'",permission,permission-08,test,authored_synthetic,training/build_dataset.py,False
+permission-08-02,PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'transformers',permission,permission-08,test,authored_synthetic,training/build_dataset.py,False
+permission-08-03,"Running Python exercise
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'datasets'
+Process finished with exit code 1",permission,permission-08,test,authored_synthetic,training/build_dataset.py,False
+permission-08-04,PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'cv2',permission,permission-08,test,authored_synthetic,training/build_dataset.py,False
+permission-08-05,"Running Python exercise
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'yaml'",permission,permission-08,test,authored_synthetic,training/build_dataset.py,False
+permission-08-06,"PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'rich'
+Process finished with exit code 1",permission,permission-08,test,authored_synthetic,training/build_dataset.py,False
+permission-08-07,"Running Python exercise
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'streamlit'",permission,permission-08,test,authored_synthetic,training/build_dataset.py,False
+permission-09-00,"Write access to torch was refused by the operating system.
+Process finished with exit code 1",permission,permission-09,test,authored_synthetic,training/build_dataset.py,False
+permission-09-01,"Running Python exercise
+Write access to sklearn was refused by the operating system.",permission,permission-09,test,authored_synthetic,training/build_dataset.py,False
+permission-09-02,Write access to transformers was refused by the operating system.,permission,permission-09,test,authored_synthetic,training/build_dataset.py,False
+permission-09-03,"Running Python exercise
+Write access to datasets was refused by the operating system.
+Process finished with exit code 1",permission,permission-09,test,authored_synthetic,training/build_dataset.py,False
+permission-09-04,Write access to cv2 was refused by the operating system.,permission,permission-09,test,authored_synthetic,training/build_dataset.py,False
+permission-09-05,"Running Python exercise
+Write access to yaml was refused by the operating system.",permission,permission-09,test,authored_synthetic,training/build_dataset.py,False
+permission-09-06,"Write access to rich was refused by the operating system.
+Process finished with exit code 1",permission,permission-09,test,authored_synthetic,training/build_dataset.py,False
+permission-09-07,"Running Python exercise
+Write access to streamlit was refused by the operating system.",permission,permission-09,test,authored_synthetic,training/build_dataset.py,False
+dependency-00-00,"ERROR: Cannot install pandas==1.0 and pandas==2.0 because these package versions have conflicting dependencies.
+Process finished with exit code 1",dependency,dependency-00,train,authored_synthetic,training/build_dataset.py,False
+dependency-00-01,"Running Python exercise
+ERROR: Cannot install numpy==1.0 and numpy==2.0 because these package versions have conflicting dependencies.",dependency,dependency-00,train,authored_synthetic,training/build_dataset.py,False
+dependency-00-02,ERROR: Cannot install flask==1.0 and flask==2.0 because these package versions have conflicting dependencies.,dependency,dependency-00,train,authored_synthetic,training/build_dataset.py,False
+dependency-00-03,"Running Python exercise
+ERROR: Cannot install requests==1.0 and requests==2.0 because these package versions have conflicting dependencies.
+Process finished with exit code 1",dependency,dependency-00,train,authored_synthetic,training/build_dataset.py,False
+dependency-00-04,ERROR: Cannot install pytest==1.0 and pytest==2.0 because these package versions have conflicting dependencies.,dependency,dependency-00,train,authored_synthetic,training/build_dataset.py,False
+dependency-00-05,"Running Python exercise
+ERROR: Cannot install scipy==1.0 and scipy==2.0 because these package versions have conflicting dependencies.",dependency,dependency-00,train,authored_synthetic,training/build_dataset.py,False
+dependency-00-06,"ERROR: Cannot install matplotlib==1.0 and matplotlib==2.0 because these package versions have conflicting dependencies.
+Process finished with exit code 1",dependency,dependency-00,train,authored_synthetic,training/build_dataset.py,False
+dependency-00-07,"Running Python exercise
+ERROR: Cannot install jupyter==1.0 and jupyter==2.0 because these package versions have conflicting dependencies.",dependency,dependency-00,train,authored_synthetic,training/build_dataset.py,False
+dependency-01-00,"ERROR: ResolutionImpossible: dependency conflict for pandas
+Process finished with exit code 1",dependency,dependency-01,train,authored_synthetic,training/build_dataset.py,False
+dependency-01-01,"Running Python exercise
+ERROR: ResolutionImpossible: dependency conflict for numpy",dependency,dependency-01,train,authored_synthetic,training/build_dataset.py,False
+dependency-01-02,ERROR: ResolutionImpossible: dependency conflict for flask,dependency,dependency-01,train,authored_synthetic,training/build_dataset.py,False
+dependency-01-03,"Running Python exercise
+ERROR: ResolutionImpossible: dependency conflict for requests
+Process finished with exit code 1",dependency,dependency-01,train,authored_synthetic,training/build_dataset.py,False
+dependency-01-04,ERROR: ResolutionImpossible: dependency conflict for pytest,dependency,dependency-01,train,authored_synthetic,training/build_dataset.py,False
+dependency-01-05,"Running Python exercise
+ERROR: ResolutionImpossible: dependency conflict for scipy",dependency,dependency-01,train,authored_synthetic,training/build_dataset.py,False
+dependency-01-06,"ERROR: ResolutionImpossible: dependency conflict for matplotlib
+Process finished with exit code 1",dependency,dependency-01,train,authored_synthetic,training/build_dataset.py,False
+dependency-01-07,"Running Python exercise
+ERROR: ResolutionImpossible: dependency conflict for jupyter",dependency,dependency-01,train,authored_synthetic,training/build_dataset.py,False
+dependency-02-00,"ERROR: Could not find a version that satisfies the requirement pandas==99.0
+Process finished with exit code 1",dependency,dependency-02,train,authored_synthetic,training/build_dataset.py,False
+dependency-02-01,"Running Python exercise
+ERROR: Could not find a version that satisfies the requirement numpy==99.0",dependency,dependency-02,train,authored_synthetic,training/build_dataset.py,False
+dependency-02-02,ERROR: Could not find a version that satisfies the requirement flask==99.0,dependency,dependency-02,train,authored_synthetic,training/build_dataset.py,False
+dependency-02-03,"Running Python exercise
+ERROR: Could not find a version that satisfies the requirement requests==99.0
+Process finished with exit code 1",dependency,dependency-02,train,authored_synthetic,training/build_dataset.py,False
+dependency-02-04,ERROR: Could not find a version that satisfies the requirement pytest==99.0,dependency,dependency-02,train,authored_synthetic,training/build_dataset.py,False
+dependency-02-05,"Running Python exercise
+ERROR: Could not find a version that satisfies the requirement scipy==99.0",dependency,dependency-02,train,authored_synthetic,training/build_dataset.py,False
+dependency-02-06,"ERROR: Could not find a version that satisfies the requirement matplotlib==99.0
+Process finished with exit code 1",dependency,dependency-02,train,authored_synthetic,training/build_dataset.py,False
+dependency-02-07,"Running Python exercise
+ERROR: Could not find a version that satisfies the requirement jupyter==99.0",dependency,dependency-02,train,authored_synthetic,training/build_dataset.py,False
+dependency-03-00,"ERROR: No matching distribution found for pandas
+Process finished with exit code 1",dependency,dependency-03,train,authored_synthetic,training/build_dataset.py,False
+dependency-03-01,"Running Python exercise
+ERROR: No matching distribution found for numpy",dependency,dependency-03,train,authored_synthetic,training/build_dataset.py,False
+dependency-03-02,ERROR: No matching distribution found for flask,dependency,dependency-03,train,authored_synthetic,training/build_dataset.py,False
+dependency-03-03,"Running Python exercise
+ERROR: No matching distribution found for requests
+Process finished with exit code 1",dependency,dependency-03,train,authored_synthetic,training/build_dataset.py,False
+dependency-03-04,ERROR: No matching distribution found for pytest,dependency,dependency-03,train,authored_synthetic,training/build_dataset.py,False
+dependency-03-05,"Running Python exercise
+ERROR: No matching distribution found for scipy",dependency,dependency-03,train,authored_synthetic,training/build_dataset.py,False
+dependency-03-06,"ERROR: No matching distribution found for matplotlib
+Process finished with exit code 1",dependency,dependency-03,train,authored_synthetic,training/build_dataset.py,False
+dependency-03-07,"Running Python exercise
+ERROR: No matching distribution found for jupyter",dependency,dependency-03,train,authored_synthetic,training/build_dataset.py,False
+dependency-04-00,"ERROR: Package 'pandas' requires a different Python: 3.8.0 not in '>=3.10'
+Process finished with exit code 1",dependency,dependency-04,train,authored_synthetic,training/build_dataset.py,False
+dependency-04-01,"Running Python exercise
+ERROR: Package 'numpy' requires a different Python: 3.8.0 not in '>=3.10'",dependency,dependency-04,train,authored_synthetic,training/build_dataset.py,False
+dependency-04-02,ERROR: Package 'flask' requires a different Python: 3.8.0 not in '>=3.10',dependency,dependency-04,train,authored_synthetic,training/build_dataset.py,False
+dependency-04-03,"Running Python exercise
+ERROR: Package 'requests' requires a different Python: 3.8.0 not in '>=3.10'
+Process finished with exit code 1",dependency,dependency-04,train,authored_synthetic,training/build_dataset.py,False
+dependency-04-04,ERROR: Package 'pytest' requires a different Python: 3.8.0 not in '>=3.10',dependency,dependency-04,train,authored_synthetic,training/build_dataset.py,False
+dependency-04-05,"Running Python exercise
+ERROR: Package 'scipy' requires a different Python: 3.8.0 not in '>=3.10'",dependency,dependency-04,train,authored_synthetic,training/build_dataset.py,False
+dependency-04-06,"ERROR: Package 'matplotlib' requires a different Python: 3.8.0 not in '>=3.10'
+Process finished with exit code 1",dependency,dependency-04,train,authored_synthetic,training/build_dataset.py,False
+dependency-04-07,"Running Python exercise
+ERROR: Package 'jupyter' requires a different Python: 3.8.0 not in '>=3.10'",dependency,dependency-04,train,authored_synthetic,training/build_dataset.py,False
+dependency-05-00,"pandas requires numpy<2, but you have numpy 2.0 which is incompatible.
+Process finished with exit code 1",dependency,dependency-05,train,authored_synthetic,training/build_dataset.py,False
+dependency-05-01,"Running Python exercise
+numpy requires numpy<2, but you have numpy 2.0 which is incompatible.",dependency,dependency-05,train,authored_synthetic,training/build_dataset.py,False
+dependency-05-02,"flask requires numpy<2, but you have numpy 2.0 which is incompatible.",dependency,dependency-05,train,authored_synthetic,training/build_dataset.py,False
+dependency-05-03,"Running Python exercise
+requests requires numpy<2, but you have numpy 2.0 which is incompatible.
+Process finished with exit code 1",dependency,dependency-05,train,authored_synthetic,training/build_dataset.py,False
+dependency-05-04,"pytest requires numpy<2, but you have numpy 2.0 which is incompatible.",dependency,dependency-05,train,authored_synthetic,training/build_dataset.py,False
+dependency-05-05,"Running Python exercise
+scipy requires numpy<2, but you have numpy 2.0 which is incompatible.",dependency,dependency-05,train,authored_synthetic,training/build_dataset.py,False
+dependency-05-06,"matplotlib requires numpy<2, but you have numpy 2.0 which is incompatible.
+Process finished with exit code 1",dependency,dependency-05,train,authored_synthetic,training/build_dataset.py,False
+dependency-05-07,"Running Python exercise
+jupyter requires numpy<2, but you have numpy 2.0 which is incompatible.",dependency,dependency-05,train,authored_synthetic,training/build_dataset.py,False
+dependency-06-00,"ERROR: Failed building wheel for fastapi
+Process finished with exit code 1",dependency,dependency-06,validation,authored_synthetic,training/build_dataset.py,False
+dependency-06-01,"Running Python exercise
+ERROR: Failed building wheel for polars",dependency,dependency-06,validation,authored_synthetic,training/build_dataset.py,False
+dependency-06-02,ERROR: Failed building wheel for seaborn,dependency,dependency-06,validation,authored_synthetic,training/build_dataset.py,False
+dependency-06-03,"Running Python exercise
+ERROR: Failed building wheel for pillow
+Process finished with exit code 1",dependency,dependency-06,validation,authored_synthetic,training/build_dataset.py,False
+dependency-06-04,ERROR: Failed building wheel for uvicorn,dependency,dependency-06,validation,authored_synthetic,training/build_dataset.py,False
+dependency-06-05,"Running Python exercise
+ERROR: Failed building wheel for nltk",dependency,dependency-06,validation,authored_synthetic,training/build_dataset.py,False
+dependency-06-06,"ERROR: Failed building wheel for sympy
+Process finished with exit code 1",dependency,dependency-06,validation,authored_synthetic,training/build_dataset.py,False
+dependency-06-07,"Running Python exercise
+ERROR: Failed building wheel for spacy",dependency,dependency-06,validation,authored_synthetic,training/build_dataset.py,False
+dependency-07-00,"ImportError: DLL load failed while importing fastapi: The specified module could not be found.
+Process finished with exit code 1",dependency,dependency-07,validation,authored_synthetic,training/build_dataset.py,False
+dependency-07-01,"Running Python exercise
+ImportError: DLL load failed while importing polars: The specified module could not be found.",dependency,dependency-07,validation,authored_synthetic,training/build_dataset.py,False
+dependency-07-02,ImportError: DLL load failed while importing seaborn: The specified module could not be found.,dependency,dependency-07,validation,authored_synthetic,training/build_dataset.py,False
+dependency-07-03,"Running Python exercise
+ImportError: DLL load failed while importing pillow: The specified module could not be found.
+Process finished with exit code 1",dependency,dependency-07,validation,authored_synthetic,training/build_dataset.py,False
+dependency-07-04,ImportError: DLL load failed while importing uvicorn: The specified module could not be found.,dependency,dependency-07,validation,authored_synthetic,training/build_dataset.py,False
+dependency-07-05,"Running Python exercise
+ImportError: DLL load failed while importing nltk: The specified module could not be found.",dependency,dependency-07,validation,authored_synthetic,training/build_dataset.py,False
+dependency-07-06,"ImportError: DLL load failed while importing sympy: The specified module could not be found.
+Process finished with exit code 1",dependency,dependency-07,validation,authored_synthetic,training/build_dataset.py,False
+dependency-07-07,"Running Python exercise
+ImportError: DLL load failed while importing spacy: The specified module could not be found.",dependency,dependency-07,validation,authored_synthetic,training/build_dataset.py,False
+dependency-08-00,"ERROR: Ignored versions that require a different python version for torch
+Process finished with exit code 1",dependency,dependency-08,test,authored_synthetic,training/build_dataset.py,False
+dependency-08-01,"Running Python exercise
+ERROR: Ignored versions that require a different python version for sklearn",dependency,dependency-08,test,authored_synthetic,training/build_dataset.py,False
+dependency-08-02,ERROR: Ignored versions that require a different python version for transformers,dependency,dependency-08,test,authored_synthetic,training/build_dataset.py,False
+dependency-08-03,"Running Python exercise
+ERROR: Ignored versions that require a different python version for datasets
+Process finished with exit code 1",dependency,dependency-08,test,authored_synthetic,training/build_dataset.py,False
+dependency-08-04,ERROR: Ignored versions that require a different python version for cv2,dependency,dependency-08,test,authored_synthetic,training/build_dataset.py,False
+dependency-08-05,"Running Python exercise
+ERROR: Ignored versions that require a different python version for yaml",dependency,dependency-08,test,authored_synthetic,training/build_dataset.py,False
+dependency-08-06,"ERROR: Ignored versions that require a different python version for rich
+Process finished with exit code 1",dependency,dependency-08,test,authored_synthetic,training/build_dataset.py,False
+dependency-08-07,"Running Python exercise
+ERROR: Ignored versions that require a different python version for streamlit",dependency,dependency-08,test,authored_synthetic,training/build_dataset.py,False
+dependency-09-00,"ImportError: cannot import name 'feature' from 'torch' (version mismatch)
+Process finished with exit code 1",dependency,dependency-09,test,authored_synthetic,training/build_dataset.py,False
+dependency-09-01,"Running Python exercise
+ImportError: cannot import name 'feature' from 'sklearn' (version mismatch)",dependency,dependency-09,test,authored_synthetic,training/build_dataset.py,False
+dependency-09-02,ImportError: cannot import name 'feature' from 'transformers' (version mismatch),dependency,dependency-09,test,authored_synthetic,training/build_dataset.py,False
+dependency-09-03,"Running Python exercise
+ImportError: cannot import name 'feature' from 'datasets' (version mismatch)
+Process finished with exit code 1",dependency,dependency-09,test,authored_synthetic,training/build_dataset.py,False
+dependency-09-04,ImportError: cannot import name 'feature' from 'cv2' (version mismatch),dependency,dependency-09,test,authored_synthetic,training/build_dataset.py,False
+dependency-09-05,"Running Python exercise
+ImportError: cannot import name 'feature' from 'yaml' (version mismatch)",dependency,dependency-09,test,authored_synthetic,training/build_dataset.py,False
+dependency-09-06,"ImportError: cannot import name 'feature' from 'rich' (version mismatch)
+Process finished with exit code 1",dependency,dependency-09,test,authored_synthetic,training/build_dataset.py,False
+dependency-09-07,"Running Python exercise
+ImportError: cannot import name 'feature' from 'streamlit' (version mismatch)",dependency,dependency-09,test,authored_synthetic,training/build_dataset.py,False
+other-00-00,"Python 3.11.9
+Successfully installed pandas
+IMPORT_OK
+Process finished with exit code 0",other,other-00,train,authored_synthetic,training/build_dataset.py,False
+other-00-01,"Running Python exercise
+Python 3.11.9
+Successfully installed numpy
+IMPORT_OK",other,other-00,train,authored_synthetic,training/build_dataset.py,False
+other-00-02,"Python 3.11.9
+Successfully installed flask
+IMPORT_OK",other,other-00,train,authored_synthetic,training/build_dataset.py,False
+other-00-03,"Running Python exercise
+Python 3.11.9
+Successfully installed requests
+IMPORT_OK
+Process finished with exit code 0",other,other-00,train,authored_synthetic,training/build_dataset.py,False
+other-00-04,"Python 3.11.9
+Successfully installed pytest
+IMPORT_OK",other,other-00,train,authored_synthetic,training/build_dataset.py,False
+other-00-05,"Running Python exercise
+Python 3.11.9
+Successfully installed scipy
+IMPORT_OK",other,other-00,train,authored_synthetic,training/build_dataset.py,False
+other-00-06,"Python 3.11.9
+Successfully installed matplotlib
+IMPORT_OK
+Process finished with exit code 0",other,other-00,train,authored_synthetic,training/build_dataset.py,False
+other-00-07,"Running Python exercise
+Python 3.11.9
+Successfully installed jupyter
+IMPORT_OK",other,other-00,train,authored_synthetic,training/build_dataset.py,False
+other-01-00,"ValueError: invalid literal for int() with base 10: 'pandas'
+Process finished with exit code 1",other,other-01,train,authored_synthetic,training/build_dataset.py,False
+other-01-01,"Running Python exercise
+ValueError: invalid literal for int() with base 10: 'numpy'",other,other-01,train,authored_synthetic,training/build_dataset.py,False
+other-01-02,ValueError: invalid literal for int() with base 10: 'flask',other,other-01,train,authored_synthetic,training/build_dataset.py,False
+other-01-03,"Running Python exercise
+ValueError: invalid literal for int() with base 10: 'requests'
+Process finished with exit code 1",other,other-01,train,authored_synthetic,training/build_dataset.py,False
+other-01-04,ValueError: invalid literal for int() with base 10: 'pytest',other,other-01,train,authored_synthetic,training/build_dataset.py,False
+other-01-05,"Running Python exercise
+ValueError: invalid literal for int() with base 10: 'scipy'",other,other-01,train,authored_synthetic,training/build_dataset.py,False
+other-01-06,"ValueError: invalid literal for int() with base 10: 'matplotlib'
+Process finished with exit code 1",other,other-01,train,authored_synthetic,training/build_dataset.py,False
+other-01-07,"Running Python exercise
+ValueError: invalid literal for int() with base 10: 'jupyter'",other,other-01,train,authored_synthetic,training/build_dataset.py,False
+other-02-00,"TypeError: unsupported operand type(s) for +: 'int' and 'str'
+Process finished with exit code 1",other,other-02,train,authored_synthetic,training/build_dataset.py,False
+other-02-01,"Running Python exercise
+TypeError: unsupported operand type(s) for +: 'int' and 'str'",other,other-02,train,authored_synthetic,training/build_dataset.py,False
+other-02-02,TypeError: unsupported operand type(s) for +: 'int' and 'str',other,other-02,train,authored_synthetic,training/build_dataset.py,False
+other-02-03,"Running Python exercise
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+Process finished with exit code 1",other,other-02,train,authored_synthetic,training/build_dataset.py,False
+other-03-00,"FileNotFoundError: [Errno 2] No such file or directory: 'pandas.csv'
+Process finished with exit code 1",other,other-03,train,authored_synthetic,training/build_dataset.py,False
+other-03-01,"Running Python exercise
+FileNotFoundError: [Errno 2] No such file or directory: 'numpy.csv'",other,other-03,train,authored_synthetic,training/build_dataset.py,False
+other-03-02,FileNotFoundError: [Errno 2] No such file or directory: 'flask.csv',other,other-03,train,authored_synthetic,training/build_dataset.py,False
+other-03-03,"Running Python exercise
+FileNotFoundError: [Errno 2] No such file or directory: 'requests.csv'
+Process finished with exit code 1",other,other-03,train,authored_synthetic,training/build_dataset.py,False
+other-03-04,FileNotFoundError: [Errno 2] No such file or directory: 'pytest.csv',other,other-03,train,authored_synthetic,training/build_dataset.py,False
+other-03-05,"Running Python exercise
+FileNotFoundError: [Errno 2] No such file or directory: 'scipy.csv'",other,other-03,train,authored_synthetic,training/build_dataset.py,False
+other-03-06,"FileNotFoundError: [Errno 2] No such file or directory: 'matplotlib.csv'
+Process finished with exit code 1",other,other-03,train,authored_synthetic,training/build_dataset.py,False
+other-03-07,"Running Python exercise
+FileNotFoundError: [Errno 2] No such file or directory: 'jupyter.csv'",other,other-03,train,authored_synthetic,training/build_dataset.py,False
+other-04-00,"ConnectionError: network unreachable while downloading pandas
+Process finished with exit code 1",other,other-04,train,authored_synthetic,training/build_dataset.py,False
+other-04-01,"Running Python exercise
+ConnectionError: network unreachable while downloading numpy",other,other-04,train,authored_synthetic,training/build_dataset.py,False
+other-04-02,ConnectionError: network unreachable while downloading flask,other,other-04,train,authored_synthetic,training/build_dataset.py,False
+other-04-03,"Running Python exercise
+ConnectionError: network unreachable while downloading requests
+Process finished with exit code 1",other,other-04,train,authored_synthetic,training/build_dataset.py,False
+other-04-04,ConnectionError: network unreachable while downloading pytest,other,other-04,train,authored_synthetic,training/build_dataset.py,False
+other-04-05,"Running Python exercise
+ConnectionError: network unreachable while downloading scipy",other,other-04,train,authored_synthetic,training/build_dataset.py,False
+other-04-06,"ConnectionError: network unreachable while downloading matplotlib
+Process finished with exit code 1",other,other-04,train,authored_synthetic,training/build_dataset.py,False
+other-04-07,"Running Python exercise
+ConnectionError: network unreachable while downloading jupyter",other,other-04,train,authored_synthetic,training/build_dataset.py,False
+other-05-00,"KeyError: 'pandas'
+Process finished with exit code 1",other,other-05,train,authored_synthetic,training/build_dataset.py,False
+other-05-01,"Running Python exercise
+KeyError: 'numpy'",other,other-05,train,authored_synthetic,training/build_dataset.py,False
+other-05-02,KeyError: 'flask',other,other-05,train,authored_synthetic,training/build_dataset.py,False
+other-05-03,"Running Python exercise
+KeyError: 'requests'
+Process finished with exit code 1",other,other-05,train,authored_synthetic,training/build_dataset.py,False
+other-05-04,KeyError: 'pytest',other,other-05,train,authored_synthetic,training/build_dataset.py,False
+other-05-05,"Running Python exercise
+KeyError: 'scipy'",other,other-05,train,authored_synthetic,training/build_dataset.py,False
+other-05-06,"KeyError: 'matplotlib'
+Process finished with exit code 1",other,other-05,train,authored_synthetic,training/build_dataset.py,False
+other-05-07,"Running Python exercise
+KeyError: 'jupyter'",other,other-05,train,authored_synthetic,training/build_dataset.py,False
+other-06-00,"ZeroDivisionError: division by zero
+Process finished with exit code 1",other,other-06,validation,authored_synthetic,training/build_dataset.py,False
+other-06-01,"Running Python exercise
+ZeroDivisionError: division by zero",other,other-06,validation,authored_synthetic,training/build_dataset.py,False
+other-06-02,ZeroDivisionError: division by zero,other,other-06,validation,authored_synthetic,training/build_dataset.py,False
+other-06-03,"Running Python exercise
+ZeroDivisionError: division by zero
+Process finished with exit code 1",other,other-06,validation,authored_synthetic,training/build_dataset.py,False
+other-07-00,"AttributeError: object has no attribute 'fastapi'
+Process finished with exit code 1",other,other-07,validation,authored_synthetic,training/build_dataset.py,False
+other-07-01,"Running Python exercise
+AttributeError: object has no attribute 'polars'",other,other-07,validation,authored_synthetic,training/build_dataset.py,False
+other-07-02,AttributeError: object has no attribute 'seaborn',other,other-07,validation,authored_synthetic,training/build_dataset.py,False
+other-07-03,"Running Python exercise
+AttributeError: object has no attribute 'pillow'
+Process finished with exit code 1",other,other-07,validation,authored_synthetic,training/build_dataset.py,False
+other-07-04,AttributeError: object has no attribute 'uvicorn',other,other-07,validation,authored_synthetic,training/build_dataset.py,False
+other-07-05,"Running Python exercise
+AttributeError: object has no attribute 'nltk'",other,other-07,validation,authored_synthetic,training/build_dataset.py,False
+other-07-06,"AttributeError: object has no attribute 'sympy'
+Process finished with exit code 1",other,other-07,validation,authored_synthetic,training/build_dataset.py,False
+other-07-07,"Running Python exercise
+AttributeError: object has no attribute 'spacy'",other,other-07,validation,authored_synthetic,training/build_dataset.py,False
+other-08-00,"IndexError: list index out of range
+Process finished with exit code 1",other,other-08,test,authored_synthetic,training/build_dataset.py,False
+other-08-01,"Running Python exercise
+IndexError: list index out of range",other,other-08,test,authored_synthetic,training/build_dataset.py,False
+other-08-02,IndexError: list index out of range,other,other-08,test,authored_synthetic,training/build_dataset.py,False
+other-08-03,"Running Python exercise
+IndexError: list index out of range
+Process finished with exit code 1",other,other-08,test,authored_synthetic,training/build_dataset.py,False
+other-09-00,"TimeoutError: request timed out for torch
+Process finished with exit code 1",other,other-09,test,authored_synthetic,training/build_dataset.py,False
+other-09-01,"Running Python exercise
+TimeoutError: request timed out for sklearn",other,other-09,test,authored_synthetic,training/build_dataset.py,False
+other-09-02,TimeoutError: request timed out for transformers,other,other-09,test,authored_synthetic,training/build_dataset.py,False
+other-09-03,"Running Python exercise
+TimeoutError: request timed out for datasets
+Process finished with exit code 1",other,other-09,test,authored_synthetic,training/build_dataset.py,False
+other-09-04,TimeoutError: request timed out for cv2,other,other-09,test,authored_synthetic,training/build_dataset.py,False
+other-09-05,"Running Python exercise
+TimeoutError: request timed out for yaml",other,other-09,test,authored_synthetic,training/build_dataset.py,False
+other-09-06,"TimeoutError: request timed out for rich
+Process finished with exit code 1",other,other-09,test,authored_synthetic,training/build_dataset.py,False
+other-09-07,"Running Python exercise
+TimeoutError: request timed out for streamlit",other,other-09,test,authored_synthetic,training/build_dataset.py,False
+challenge-00,"Traceback (most recent call last):
+  File ""<string>"", line 1, in <module>
+ModuleNotFoundError: No module named 'instructiongap_nonexistent_module'",module_missing,challenge-00,challenge,controlled_execution,import instructiongap_nonexistent_module,False
+challenge-01,"Traceback (most recent call last):
+  File ""<string>"", line 1, in <module>
+ModuleNotFoundError: No module named 'missing_training_package'",module_missing,challenge-01,challenge,controlled_execution,__import__('missing_training_package'),False
+challenge-02,"File ""<string>"", line 1
+    if True print(1)
+            ^^^^^
+SyntaxError: invalid syntax",syntax,challenge-02,challenge,controlled_execution,if True print(1),False
+challenge-03,"File ""<string>"", line 1
+    def broken(:
+               ^
+SyntaxError: invalid syntax",syntax,challenge-03,challenge,controlled_execution,"def broken(:
+ pass",False
+challenge-04,"File ""<string>"", line 1
+    x = [1, 2
+        ^
+SyntaxError: '[' was never closed",syntax,challenge-04,challenge,controlled_execution,"x = [1, 2",False
+challenge-05,"Traceback (most recent call last):
+  File ""<string>"", line 1, in <module>
+ValueError: invalid literal for int() with base 10: 'hello'",other,challenge-05,challenge,controlled_execution,int('hello'),False
+challenge-06,"Traceback (most recent call last):
+  File ""<string>"", line 1, in <module>
+ZeroDivisionError: division by zero",other,challenge-06,challenge,controlled_execution,1/0,False
+challenge-07,"Traceback (most recent call last):
+  File ""<string>"", line 1, in <module>
+IndexError: list index out of range",other,challenge-07,challenge,controlled_execution,[][4],False
+challenge-08,"Traceback (most recent call last):
+  File ""<string>"", line 1, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: 'instructiongap_file_does_not_exist.csv'",other,challenge-08,challenge,controlled_execution,open('instructiongap_file_does_not_exist.csv'),False
+challenge-09,"Traceback (most recent call last):
+  File ""<string>"", line 1, in <module>
+KeyError: 'missing'",other,challenge-09,challenge,controlled_execution,{}['missing'],False
+challenge-10,"Traceback (most recent call last):
+  File ""<string>"", line 1, in <module>
+PermissionError: [Errno 13] Permission denied: 'exercise.csv'",permission,challenge-10,challenge,explicitly_raised_exception,"raise PermissionError(13, 'Permission denied', 'exercise.csv')",False

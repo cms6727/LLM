@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "train": 272,
+    "validation": 88,
+    "test": 88,
+    "challenge": 11
+  },
+  "sha256": "c1c5f04a889a0733ee74eaa61c606cdd3ae06385834f4f3646936610d0aca350",
+  "labels": [
+    "command_not_found",
+    "module_missing",
+    "syntax",
+    "permission",
+    "dependency",
+    "other"
+  ],
+  "split_unit": "template family; fixed before training",
+  "limitations": [
+    "Synthetic pilot, not student-collected data",
+    "Ground truth authored with AI assistance; no independent human label review",
+    "Test set has only two template families per class",
+    "Permission challenge is explicitly raised, not an actual OS denial",
+    "English logs only; no Korean prose benchmark",
+    "Other combines normal output and unsupported errors; it does not mean success"
+  ]
+}

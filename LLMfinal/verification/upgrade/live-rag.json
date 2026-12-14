@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-12-04T13:22:53.587Z",
+  "elapsedSeconds": 0.855,
+  "result": {
+    "answer": "ModuleNotFoundError는 import할 모듈을 찾지 못했을 때 발생합니다. 이 오류 하나로 모든 Python 환경에서 패키지가 미설치 상태라고 판단할 수는 없습니다.\n\npython -m pip는 지정한 Python 인터프리터를 이용해 pip를 실행합니다. 설치에 사용한 Python과 코드를 실행하는 Python이 다를 수 있으므로 경로를 비교하는 것이 먼저입니다.",
+    "sources": [
+      {
+        "id": "module",
+        "title": "모듈을 찾지 못할 때",
+        "url": "https://docs.python.org/3/library/exceptions.html#ModuleNotFoundError",
+        "publisher": "Python 공식 문서",
+        "terms": "ModuleNotFoundError ImportError No module named 모듈 못찾 찾지 import 불러오기",
+        "summary": "ModuleNotFoundError는 import할 모듈을 찾지 못했을 때 발생합니다. 이 오류 하나로 모든 Python 환경에서 패키지가 미설치 상태라고 판단할 수는 없습니다.",
+        "checks": [
+          "오류가 난 실행 환경에서 Python 실행 파일 위치를 확인하세요.",
+          "아래 pip 문서와 함께 패키지 설치 환경을 비교하세요."
+        ],
+        "commands": [
+          "python -c \"import sys; print(sys.executable)\""
+        ],
+        "reviewedAt": "2026-12-04",
+        "kind": "공식 문서의 한국어 요약",
+        "checksLabel": "프로젝트에서 구성한 확인 절차",
+        "score": 10.574,
+        "hits": 5
+      },
+      {
+        "id": "pip",
+        "title": "설치한 Python과 실행한 Python 비교",
+        "url": "https://pip.pypa.io/en/stable/user_guide/#running-pip",
+        "publisher": "pip 공식 문서",
+        "terms": "pip python interpreter executable 설치했는데 설치했어 installed environment 모듈 pandas numpy 다른 환경 위치 인터프리터",
+        "summary": "python -m pip는 지정한 Python 인터프리터를 이용해 pip를 실행합니다. 설치에 사용한 Python과 코드를 실행하는 Python이 다를 수 있으므로 경로를 비교하는 것이 먼저입니다.",
+        "checks": [
+          "오류가 난 터미널 또는 IDE의 인터프리터 경로를 확인하세요.",
+          "python -m pip --version의 설치 경로와 Python 버전을 비교하세요."
+        ],
+        "commands": [
+          "python -m pip --version",
+          "python -c \"import sys; print(sys.executable)\""
+        ],
+        "reviewedAt": "2026-12-04",
+        "kind": "공식 문서의 한국어 요약",
+        "checksLabel": "프로젝트에서 구성한 확인 절차",
+        "score": 1.725,
+        "hits": 1
+      }
+    ],
+    "abstained": false,
+    "model": "qwen3-vl:4b-instruct",
+    "knowledgeVersion": "2026-12-04.1",
+    "generation": "extractive-fallback",
+    "notice": "현재 상태를 단정하는 표현이 감지되어 생성 설명 대신 검토한 문서 요약을 표시합니다."
+  }
+}

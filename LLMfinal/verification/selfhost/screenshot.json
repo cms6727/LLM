@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-12-02T08:40:47.324Z",
+  "model": "qwen3-vl:4b-instruct",
+  "inputDescription": "Synthetic terminal.png + three English guide steps",
+  "result": {
+    "observations": "Python 3.11.9\nModuleNotFoundError: No module named 'pandas'",
+    "explanation": "pandas 모듈이 설치되지 않았습니다. Python 환경에 pandas가 없기 때문에 import 시 오류가 발생합니다. pandas를 설치해야 합니다.",
+    "extractedGuide": "",
+    "caveats": [],
+    "workflow": [],
+    "model": "qwen3-vl:4b-instruct",
+    "elapsedSeconds": 8,
+    "execution": "self-hosted"
+  }
+}

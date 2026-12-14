@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-02T08:40:55.155Z",
+  "model": "qwen3-vl:4b-instruct",
+  "inputDescription": "Korean guide + pasted pandas error",
+  "result": {
+    "observations": "",
+    "explanation": "pandas 모듈이 설치되지 않았기 때문에 발생한 오류입니다. Python 환경에 pandas가 없으므로, 설치 후 다시 실행해야 합니다.",
+    "extractedGuide": "",
+    "caveats": [],
+    "workflow": [
+      {
+        "title": "Python 3.10 이상 설치",
+        "prerequisites": [],
+        "evidenceQuote": "1. Python 3.10 이상을 설치합니다."
+      },
+      {
+        "title": "pandas 설치",
+        "prerequisites": [],
+        "evidenceQuote": "2. pandas를 설치합니다."
+      },
+      {
+        "title": "import pandas 실행",
+        "prerequisites": [],
+        "evidenceQuote": "3. import pandas를 실행합니다."
+      }
+    ],
+    "model": "qwen3-vl:4b-instruct",
+    "elapsedSeconds": 7.8,
+    "execution": "self-hosted"
+  }
+}

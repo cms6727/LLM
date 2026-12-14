@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Seoul",
+  "scope": "PPTX/PY/IPYNB local condition extraction and existing project regression tests",
+  "tests": {
+    "command": "node --test tests/*.test.mjs",
+    "total": 75,
+    "passed": 75,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0
+  },
+  "sourceStats": {
+    "chapter4": {
+      "documents": [
+        {
+          "kind": "pptx",
+          "units": 23,
+          "textUnits": 23
+        },
+        {
+          "kind": "ipynb",
+          "units": 24,
+          "textUnits": 24
+        }
+      ],
+      "candidates": 14,
+      "selectedByDefault": 0,
+      "byKind": {
+        "package": 4,
+        "import": 8,
+        "environment": 1,
+        "resource": 1
+      },
+      "warningCount": 1
+    },
+    "chapter7": {
+      "documents": [
+        {
+          "kind": "pptx",
+          "units": 18,
+          "textUnits": 18
+        },
+        {
+          "kind": "ipynb",
+          "units": 38,
+          "textUnits": 38
+        }
+      ],
+      "candidates": 20,
+      "selectedByDefault": 3,
+      "byKind": {
+        "package": 12,
+        "python": 1,
+        "import": 7
+      },
+      "warningCount": 1
+    }
+  },
+  "review": {
+    "changedFiles": [
+      "README.md",
+      "dist/app.js",
+      "dist/index.html",
+      "dist/styles.css",
+      "dist/course-inputs.js",
+      "tests/course-inputs.test.mjs"
+    ],
+    "teacherFilesIncluded": false,
+    "credentialFindings": [],
+    "intentionalCredentialTestFixture": true,
+    "notes": [
+      "Only test-fixture dummy key text was found in newly added tests.",
+      "No teacher PPTX/notebook files are copied into dist.",
+      "Uploaded file parsing has no network requests and does not execute source code.",
+      "These tests do not establish real-user learning effectiveness."
+    ]
+  }
+}

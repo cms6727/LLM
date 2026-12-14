@@ -1,0 +1,6 @@
+PS C:\demo\project> python --version
+Python 3.11.9
+(.venv) PS C:\demo\project> python -c "import pandas; print(pandas.__version__)"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'pandas'

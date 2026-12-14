@@ -1,0 +1,1130 @@
+{
+  "labels": [
+    "command_not_found",
+    "dependency",
+    "module_missing",
+    "other",
+    "permission",
+    "syntax"
+  ],
+  "dataset_sha256": "c1c5f04a889a0733ee74eaa61c606cdd3ae06385834f4f3646936610d0aca350",
+  "split_counts": {
+    "train": 272,
+    "validation": 88,
+    "test": 88,
+    "challenge": 11
+  },
+  "tfidf_trials": [
+    {
+      "C": 0.3,
+      "validation_macro_f1": 0.4606227106227106
+    },
+    {
+      "C": 1,
+      "validation_macro_f1": 0.4774833808167142
+    },
+    {
+      "C": 3,
+      "validation_macro_f1": 0.4774833808167142
+    },
+    {
+      "C": 10,
+      "validation_macro_f1": 0.48170194003527333
+    }
+  ],
+  "results": {
+    "validation": {
+      "rules": {
+        "accuracy": 0.6363636363636364,
+        "macro_f1": 0.6269841269841269,
+        "confusion_matrix": [
+          [
+            8,
+            0,
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            16,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            8,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            12
+          ]
+        ],
+        "per_class": {
+          "command_not_found": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 16.0
+          },
+          "dependency": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 16.0
+          },
+          "module_missing": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 16.0
+          },
+          "other": {
+            "precision": 0.2727272727272727,
+            "recall": 1.0,
+            "f1-score": 0.42857142857142855,
+            "support": 12.0
+          },
+          "permission": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 16.0
+          },
+          "syntax": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "accuracy": 0.6363636363636364,
+          "macro avg": {
+            "precision": 0.712121212121212,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.6269841269841269,
+            "support": 88.0
+          },
+          "weighted avg": {
+            "precision": 0.71900826446281,
+            "recall": 0.6363636363636364,
+            "f1-score": 0.6190476190476191,
+            "support": 88.0
+          }
+        },
+        "macro_labels": [
+          "command_not_found",
+          "dependency",
+          "module_missing",
+          "other",
+          "permission",
+          "syntax"
+        ]
+      },
+      "tfidf": {
+        "accuracy": 0.4431818181818182,
+        "macro_f1": 0.48170194003527333,
+        "confusion_matrix": [
+          [
+            10,
+            6,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            1,
+            3,
+            0
+          ],
+          [
+            2,
+            3,
+            0,
+            3,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            12
+          ]
+        ],
+        "per_class": {
+          "command_not_found": {
+            "precision": 0.8333333333333334,
+            "recall": 0.625,
+            "f1-score": 0.7142857142857143,
+            "support": 16.0
+          },
+          "dependency": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 16.0
+          },
+          "module_missing": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1-score": 0.5,
+            "support": 16.0
+          },
+          "other": {
+            "precision": 0.08333333333333333,
+            "recall": 0.08333333333333333,
+            "f1-score": 0.08333333333333333,
+            "support": 12.0
+          },
+          "permission": {
+            "precision": 0.7272727272727273,
+            "recall": 0.5,
+            "f1-score": 0.5925925925925926,
+            "support": 16.0
+          },
+          "syntax": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "accuracy": 0.4431818181818182,
+          "macro avg": {
+            "precision": 0.523989898989899,
+            "recall": 0.45138888888888884,
+            "f1-score": 0.48170194003527333,
+            "support": 88.0
+          },
+          "weighted avg": {
+            "precision": 0.5223829201101928,
+            "recall": 0.4431818181818182,
+            "f1-score": 0.47625060125060126,
+            "support": 88.0
+          }
+        },
+        "macro_labels": [
+          "command_not_found",
+          "dependency",
+          "module_missing",
+          "other",
+          "permission",
+          "syntax"
+        ]
+      },
+      "bert": {
+        "accuracy": 0.5113636363636364,
+        "macro_f1": 0.4807760141093474,
+        "confusion_matrix": [
+          [
+            8,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            7,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            15,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            12
+          ]
+        ],
+        "per_class": {
+          "command_not_found": {
+            "precision": 0.3076923076923077,
+            "recall": 0.5,
+            "f1-score": 0.38095238095238093,
+            "support": 16.0
+          },
+          "dependency": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 16.0
+          },
+          "module_missing": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 16.0
+          },
+          "other": {
+            "precision": 0.5333333333333333,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.5925925925925926,
+            "support": 12.0
+          },
+          "permission": {
+            "precision": 0.5,
+            "recall": 0.0625,
+            "f1-score": 0.1111111111111111,
+            "support": 16.0
+          },
+          "syntax": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "accuracy": 0.5113636363636364,
+          "macro avg": {
+            "precision": 0.5012820512820513,
+            "recall": 0.5381944444444444,
+            "f1-score": 0.4807760141093474,
+            "support": 88.0
+          },
+          "weighted avg": {
+            "precision": 0.47715617715617714,
+            "recall": 0.5113636363636364,
+            "f1-score": 0.4520923520923521,
+            "support": 88.0
+          }
+        },
+        "macro_labels": [
+          "command_not_found",
+          "dependency",
+          "module_missing",
+          "other",
+          "permission",
+          "syntax"
+        ]
+      }
+    },
+    "test": {
+      "rules": {
+        "accuracy": 0.5454545454545454,
+        "macro_f1": 0.5069444444444444,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            16,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            8,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            12
+          ]
+        ],
+        "per_class": {
+          "command_not_found": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 16.0
+          },
+          "dependency": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 16.0
+          },
+          "module_missing": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 16.0
+          },
+          "other": {
+            "precision": 0.23076923076923078,
+            "recall": 1.0,
+            "f1-score": 0.375,
+            "support": 12.0
+          },
+          "permission": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 16.0
+          },
+          "syntax": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "accuracy": 0.5454545454545454,
+          "macro avg": {
+            "precision": 0.5384615384615384,
+            "recall": 0.5833333333333334,
+            "f1-score": 0.5069444444444444,
+            "support": 88.0
+          },
+          "weighted avg": {
+            "precision": 0.5314685314685316,
+            "recall": 0.5454545454545454,
+            "f1-score": 0.490530303030303,
+            "support": 88.0
+          }
+        },
+        "macro_labels": [
+          "command_not_found",
+          "dependency",
+          "module_missing",
+          "other",
+          "permission",
+          "syntax"
+        ]
+      },
+      "tfidf": {
+        "accuracy": 0.7272727272727273,
+        "macro_f1": 0.6816059757236227,
+        "confusion_matrix": [
+          [
+            16,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            11,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            0,
+            1,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            16,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            12
+          ]
+        ],
+        "per_class": {
+          "command_not_found": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 16.0
+          },
+          "dependency": {
+            "precision": 0.4444444444444444,
+            "recall": 0.5,
+            "f1-score": 0.47058823529411764,
+            "support": 16.0
+          },
+          "module_missing": {
+            "precision": 0.5789473684210527,
+            "recall": 0.6875,
+            "f1-score": 0.6285714285714286,
+            "support": 16.0
+          },
+          "other": {
+            "precision": 0.3333333333333333,
+            "recall": 0.08333333333333333,
+            "f1-score": 0.13333333333333333,
+            "support": 12.0
+          },
+          "permission": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 16.0
+          },
+          "syntax": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1-score": 0.8571428571428571,
+            "support": 12.0
+          },
+          "accuracy": 0.7272727272727273,
+          "macro avg": {
+            "precision": 0.6844541910331383,
+            "recall": 0.7118055555555557,
+            "f1-score": 0.6816059757236227,
+            "support": 88.0
+          },
+          "weighted avg": {
+            "precision": 0.697434875066454,
+            "recall": 0.7272727272727273,
+            "f1-score": 0.6985485103132162,
+            "support": 88.0
+          }
+        },
+        "macro_labels": [
+          "command_not_found",
+          "dependency",
+          "module_missing",
+          "other",
+          "permission",
+          "syntax"
+        ]
+      },
+      "bert": {
+        "accuracy": 0.6704545454545454,
+        "macro_f1": 0.6393162393162393,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            8,
+            8,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            15,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            8
+          ]
+        ],
+        "per_class": {
+          "command_not_found": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 16.0
+          },
+          "dependency": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 16.0
+          },
+          "module_missing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 16.0
+          },
+          "other": {
+            "precision": 0.42857142857142855,
+            "recall": 1.0,
+            "f1-score": 0.6,
+            "support": 12.0
+          },
+          "permission": {
+            "precision": 0.6521739130434783,
+            "recall": 0.9375,
+            "f1-score": 0.7692307692307693,
+            "support": 16.0
+          },
+          "syntax": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.8,
+            "support": 12.0
+          },
+          "accuracy": 0.6704545454545454,
+          "macro avg": {
+            "precision": 0.6801242236024844,
+            "recall": 0.6840277777777778,
+            "f1-score": 0.6393162393162393,
+            "support": 88.0
+          },
+          "weighted avg": {
+            "precision": 0.6770186335403726,
+            "recall": 0.6704545454545454,
+            "f1-score": 0.6337995337995337,
+            "support": 88.0
+          }
+        },
+        "macro_labels": [
+          "command_not_found",
+          "dependency",
+          "module_missing",
+          "other",
+          "permission",
+          "syntax"
+        ]
+      }
+    },
+    "challenge": {
+      "rules": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "per_class": {
+          "command_not_found": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "dependency": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "module_missing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "other": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 5.0
+          },
+          "permission": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "syntax": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.6666666666666666,
+            "support": 11.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 11.0
+          }
+        },
+        "macro_labels": [
+          "module_missing",
+          "other",
+          "permission",
+          "syntax"
+        ]
+      },
+      "tfidf": {
+        "accuracy": 0.7272727272727273,
+        "macro_f1": 0.7857142857142857,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "per_class": {
+          "command_not_found": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "dependency": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "module_missing": {
+            "precision": 0.4,
+            "recall": 1.0,
+            "f1-score": 0.5714285714285714,
+            "support": 2.0
+          },
+          "other": {
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1-score": 0.5714285714285714,
+            "support": 5.0
+          },
+          "permission": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "syntax": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "accuracy": 0.7272727272727273,
+          "macro avg": {
+            "precision": 0.5666666666666667,
+            "recall": 0.5666666666666667,
+            "f1-score": 0.5238095238095238,
+            "support": 11.0
+          },
+          "weighted avg": {
+            "precision": 0.890909090909091,
+            "recall": 0.7272727272727273,
+            "f1-score": 0.7272727272727273,
+            "support": 11.0
+          }
+        },
+        "macro_labels": [
+          "module_missing",
+          "other",
+          "permission",
+          "syntax"
+        ]
+      },
+      "bert": {
+        "accuracy": 0.5454545454545454,
+        "macro_f1": 0.4464285714285714,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "per_class": {
+          "command_not_found": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "dependency": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "module_missing": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1-score": 0.5,
+            "support": 2.0
+          },
+          "other": {
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1-score": 0.2857142857142857,
+            "support": 5.0
+          },
+          "permission": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "syntax": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "accuracy": 0.5454545454545454,
+          "macro avg": {
+            "precision": 0.3055555555555555,
+            "recall": 0.3666666666666667,
+            "f1-score": 0.2976190476190476,
+            "support": 11.0
+          },
+          "weighted avg": {
+            "precision": 0.5606060606060606,
+            "recall": 0.5454545454545454,
+            "f1-score": 0.4935064935064935,
+            "support": 11.0
+          }
+        },
+        "macro_labels": [
+          "module_missing",
+          "other",
+          "permission",
+          "syntax"
+        ]
+      }
+    }
+  },
+  "model": "google/bert_uncased_L-2_H-128_A-2",
+  "seed": 42,
+  "base_revision": null,
+  "selected_epoch": 12,
+  "training": {
+    "device": "cpu",
+    "epochs": 12,
+    "max_length": 128,
+    "batch_size": 16,
+    "learning_rate": 5e-05,
+    "seconds": 21.544450521469116,
+    "trainable_parameters": 4386694,
+    "embedding_weight_delta_l2": 0.4919827878475189,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 1.7645694929010727,
+        "validation_macro_f1": 0.06791702188121625
+      },
+      {
+        "epoch": 2,
+        "loss": 1.7135023229262407,
+        "validation_macro_f1": 0.08787482891626229
+      },
+      {
+        "epoch": 3,
+        "loss": 1.6552281660192154,
+        "validation_macro_f1": 0.19301075268817203
+      },
+      {
+        "epoch": 4,
+        "loss": 1.5858535415986006,
+        "validation_macro_f1": 0.277270955165692
+      },
+      {
+        "epoch": 5,
+        "loss": 1.4916648514130537,
+        "validation_macro_f1": 0.3287157287157287
+      },
+      {
+        "epoch": 6,
+        "loss": 1.3934307589250452,
+        "validation_macro_f1": 0.3934810172491332
+      },
+      {
+        "epoch": 7,
+        "loss": 1.2966132023755241,
+        "validation_macro_f1": 0.42983666896710365
+      },
+      {
+        "epoch": 8,
+        "loss": 1.1915121849845438,
+        "validation_macro_f1": 0.4317805383022774
+      },
+      {
+        "epoch": 9,
+        "loss": 1.0983659870484297,
+        "validation_macro_f1": 0.45303030303030306
+      },
+      {
+        "epoch": 10,
+        "loss": 1.0047641747138079,
+        "validation_macro_f1": 0.4628926968584251
+      },
+      {
+        "epoch": 11,
+        "loss": 0.9274397141793195,
+        "validation_macro_f1": 0.45777777777777784
+      },
+      {
+        "epoch": 12,
+        "loss": 0.8399678714135114,
+        "validation_macro_f1": 0.4807760141093474
+      }
+    ]
+  }
+}

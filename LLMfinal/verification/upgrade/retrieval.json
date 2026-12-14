@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-04",
+  "kind": "developer-authored acceptance checks; not independent evaluation",
+  "count": 25,
+  "top1": 25,
+  "top3": 25,
+  "rows": [
+    {
+      "query": "ModuleNotFoundError: No module named numpy",
+      "expected": "module",
+      "retrieved": [
+        "module",
+        "pip"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "No module named pandas",
+      "expected": "module",
+      "retrieved": [
+        "module",
+        "pip"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "모듈을 찾지 못해요",
+      "expected": "module",
+      "retrieved": [
+        "module",
+        "python-command"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "설치했는데 실행하면 안 돼요",
+      "expected": "pip",
+      "retrieved": [
+        "pip"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "pip interpreter executable",
+      "expected": "pip",
+      "retrieved": [
+        "pip"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "already installed but import fails",
+      "expected": "pip",
+      "retrieved": [
+        "pip",
+        "module"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "가상환경 활성화 여부",
+      "expected": "venv",
+      "retrieved": [
+        "venv",
+        "pip"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "sys.prefix base_prefix",
+      "expected": "venv",
+      "retrieved": [
+        "venv",
+        "pip"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "venv activate .venv",
+      "expected": "venv",
+      "retrieved": [
+        "venv",
+        "pip"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "SyntaxError: invalid syntax",
+      "expected": "syntax",
+      "retrieved": [
+        "syntax"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "IndentationError: expected an indented block",
+      "expected": "syntax",
+      "retrieved": [
+        "syntax"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "문법 들여쓰기 콜론",
+      "expected": "syntax",
+      "retrieved": [
+        "syntax"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "ResolutionImpossible",
+      "expected": "dependency",
+      "retrieved": [
+        "dependency"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "conflicting dependencies cannot install",
+      "expected": "dependency",
+      "retrieved": [
+        "dependency"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "패키지 의존성 버전 충돌",
+      "expected": "dependency",
+      "retrieved": [
+        "dependency",
+        "version"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "PermissionError: [Errno 13] Permission denied",
+      "expected": "permission",
+      "retrieved": [
+        "permission"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "WinError 5 Access is denied",
+      "expected": "permission",
+      "retrieved": [
+        "permission"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "파일 권한 거부",
+      "expected": "permission",
+      "retrieved": [
+        "permission"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "python: command not found",
+      "expected": "python-command",
+      "retrieved": [
+        "python-command"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "python is not recognized as an internal or external command",
+      "expected": "python-command",
+      "retrieved": [
+        "python-command"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "python 명령을 인식하지 못합니다",
+      "expected": "python-command",
+      "retrieved": [
+        "python-command"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "Python version 3.9 요구 버전 이상",
+      "expected": "version",
+      "retrieved": [
+        "version",
+        "dependency"
+      ],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "오늘 점심 메뉴 추천",
+      "expected": null,
+      "retrieved": [],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "졸업 학점 알려줘",
+      "expected": null,
+      "retrieved": [],
+      "top1": true,
+      "top3": true
+    },
+    {
+      "query": "",
+      "expected": null,
+      "retrieved": [],
+      "top1": true,
+      "top3": true
+    }
+  ]
+}

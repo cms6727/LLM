@@ -1,0 +1,5 @@
+pdfjs-dist 5.6.205
+Source: https://github.com/mozilla/pdf.js
+Bundled from the Codex workspace dependency runtime (26.1123.11515).
+License: Apache-2.0 (see LICENSE).
+Files: legacy compatibility minified core and worker, CMaps, standard font data.
